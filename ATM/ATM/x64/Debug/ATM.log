@@ -1,0 +1,4 @@
+﻿  ATM.cpp
+C:\Users\ZORO\source\repos\ATM\ATM.cpp(42,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\ZORO\source\repos\ATM\ATM.cpp(203,1): warning C4715: 'DepositBalanceToClientByAccountNumber': not all control paths return a value
+  ATM.vcxproj -> C:\Users\ZORO\source\repos\ATM\x64\Debug\ATM.exe
